@@ -1,0 +1,37 @@
+.hero {
+  position: relative;
+  display: grid;
+  width: 100%;
+  border-radius: 0 0 1.2rem 1.2rem;
+  overflow: visible;
+  background: var(--primary-100);
+}
+
+/* Full image - no cropping */
+.heroImage {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0 0 1.2rem 1.2rem;
+  pointer-events: none;
+}
+
+/* Tablet & Desktop */
+@media (min-width: 769px) {
+  .hero {
+    border-radius: 0 0 2rem 2rem;
+  }
+
+  .heroImage {
+    border-radius: 0 0 2rem 2rem;
+  }
+
+  /* .heroOverlay {
+   padding: 1rem 0.75rem 1rem;
+  } */
+
+  .heroContent {
+    padding: 2rem 0;
+  }
+}

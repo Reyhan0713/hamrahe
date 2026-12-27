@@ -1,0 +1,396 @@
+.hotelDetailsPage {
+  min-height: 100vh;
+  padding: 24px 16px 60px;
+  background: #fffaf2;
+  color: #253746;
+}
+
+.detailsContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.backToHome {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  color: #16a99a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.backToHome:hover {
+  color: #10877c;
+}
+
+.detailsHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.detailsHeader h1 {
+  margin: 0 0 10px;
+  font-size: 1.5rem;
+  line-height: 1.7;
+}
+
+.detailsLocation {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: #71808b;
+  font-size: 0.9rem;
+}
+
+.detailsRating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #253746;
+  font-size: 0.95rem;
+}
+
+.detailsRating > span:first-child {
+  color: #f5ad32;
+  font-size: 1.2rem;
+}
+
+.ratingReviews {
+  color: #87939c;
+  font-size: 0.82rem;
+}
+
+.detailsHeroImage {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #eee8df;
+}
+
+.detailsHeroImage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detailsLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.detailsMain {
+  min-width: 0;
+}
+
+.detailsSection {
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid #eee9e0;
+}
+
+.detailsSection h2 {
+  margin: 0 0 18px;
+  font-size: 1.2rem;
+}
+
+.hotelSummary {
+  margin: 0 0 12px;
+  font-weight: 600;
+  line-height: 2;
+}
+
+.hotelDescription {
+  margin: 0;
+  color: #687782;
+  font-size: 0.92rem;
+  line-height: 2.1;
+}
+
+.hotelSpecifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.specificationItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 12px;
+  border: 1px solid #eee9e0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.specificationIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #eaf8f5;
+  color: #16a99a;
+  font-size: 1.15rem;
+}
+
+.specificationItem > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.specificationLabel {
+  color: #87939c;
+  font-size: 0.78rem;
+}
+
+.specificationItem strong {
+  font-size: 0.9rem;
+}
+
+.detailsAmenities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.detailsAmenity {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f2faf8;
+  font-size: 0.88rem;
+}
+
+.detailsAmenity span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #16a99a;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.detailsAmenity svg {
+  display: block;
+}
+
+.hotelAddress {
+  margin: 0 0 16px;
+  color: #687782;
+  line-height: 1.9;
+  font-size: 0.9rem;
+}
+
+.detailsMap {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.detailsMap .leaflet-container {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.externalMapLink {
+  display: inline-block;
+  margin-top: 14px;
+  color: #16a99a;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.externalMapLink:hover {
+  text-decoration: underline;
+}
+
+.hotelDetailsMarker {
+  background: transparent;
+  border: none;
+}
+
+.hotelMarkerPin {
+  width: 20px;
+  height: 20px;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #16a99a;
+  box-shadow: 0 2px 8px #0004;
+}
+
+.detailsSidebar {
+  width: 100%;
+}
+
+.bookingCard {
+  padding: 22px;
+  border: 1px solid #eee9e0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 28px #2537460a;
+}
+
+.bookingLabel {
+  margin: 0 0 8px;
+  color: #71808b;
+  font-size: 0.9rem;
+}
+
+.bookingPrice {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bookingPrice strong {
+  color: #16a99a;
+  font-size: 1.65rem;
+}
+
+.bookingPrice span {
+  color: #71808b;
+  font-size: 0.85rem;
+}
+
+.bookingDivider {
+  height: 1px;
+  margin: 20px 0;
+  background: #eee9e0;
+}
+
+.bookingInfo {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+}
+
+.bookingInfo span {
+  color: #71808b;
+}
+
+.bookingInfo strong {
+  text-align: left;
+}
+
+.bookingButton {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 10px;
+  background: #d7e9e6;
+  color: #527b75;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: not-allowed;
+}
+
+.bookingNotice {
+  margin: 12px 0 0;
+  color: #a08a69;
+  font-size: 0.76rem;
+  line-height: 1.9;
+  text-align: center;
+}
+
+.mutedText,
+.detailsMessage {
+  color: #71808b;
+  line-height: 2;
+}
+
+.detailsMessage {
+  padding: 40px 16px;
+  text-align: center;
+}
+
+/* تبلت */
+@media (min-width: 600px) {
+  .hotelDetailsPage {
+    padding: 32px 28px 60px;
+  }
+
+  .detailsHeader {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .detailsHeroImage {
+    height: 360px;
+  }
+
+  .hotelSpecifications {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .detailsAmenities {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* دسکتاپ */
+@media (min-width: 900px) {
+  .hotelDetailsPage {
+    padding-top: 40px;
+  }
+
+  .detailsHeader h1 {
+    font-size: 1.8rem;
+  }
+
+  .detailsHeroImage {
+    height: 440px;
+  }
+
+  .detailsLayout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 36px;
+  }
+
+  .detailsSidebar {
+    position: sticky;
+    top: 24px;
+    align-self: start;
+  }
+
+  .detailsAmenities {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.detailsTitleRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.detailsTitleRow h1 {
+  margin: 0;
+}

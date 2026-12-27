@@ -1,0 +1,589 @@
+/* ---------- Base (Mobile) ---------- */
+.searchPanel {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  max-width: 768px;
+  min-width: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Search container — hidden by default on mobile */
+.headerSearch {
+  display: none;
+  width: 100%;
+}
+
+/* Mobile search toggle — visible on mobile */
+.mobileSearchToggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+
+  width: 100%;
+  padding: 0.8rem 1rem;
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 1rem;
+  background: rgba(255, 247, 232, 0.35);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--shadow-md);
+
+  color: var(--navy-700);
+  font-family: inherit;
+  text-align: right;
+}
+
+.mobileSearchToggleText {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.mobileSearchToggleText svg {
+  color: var(--primary-700);
+  font-size: 1.1rem;
+}
+
+.mobileSearchToggleHint {
+  flex: 1 0 100%;
+  padding-right: 1.7rem;
+  color: var(--text-500);
+  font-size: 0.72rem;
+  font-weight: 400;
+}
+
+/* Expanded search panel on mobile */
+.headerSearch.headerSearchExpanded {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  left: 0;
+  z-index: 30;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+
+  width: 100%;
+  padding: 0.85rem;
+
+  background: rgba(255, 247, 232, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.headerSearchExpanded .headerSearchItem {
+  width: 100%;
+}
+
+.headerSearchExpanded .searchControl,
+.headerSearchExpanded .headerSearchBtn {
+  height: 44px;
+}
+
+.headerSearchExpanded .searchButtonItem,
+.headerSearchExpanded .headerSearchBtn {
+  width: 100%;
+}
+
+/* Search fields */
+.headerSearchItem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  width: 100%;
+}
+
+/* Field widths */
+.destinationItem,
+.dateItem,
+.guestItem {
+  width: 100%;
+}
+
+/* Icons */
+.headerIcon {
+  flex: 0 0 1.2rem;
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.locationIcon {
+  color: var(--coral-500);
+}
+
+.dateIcon,
+.guestIcon {
+  color: var(--primary-700);
+}
+
+/* Shared control style */
+.searchControl {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 0 0.75rem;
+
+  border: 1px solid var(--text-100);
+  border-radius: 0.7rem;
+  background: rgba(255, 255, 255, 0.9);
+
+  color: var(--navy-700);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.searchControl:focus {
+  border-color: var(--primary-500);
+  box-shadow: 0 0 0 3px rgba(22, 169, 154, 0.1);
+}
+
+.searchControl:hover {
+  border-color: var(--primary-500);
+}
+
+/* Destination input wrapper */
+.destinationSearch {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.destinationSearch input {
+  font-family: inherit;
+  text-align: right;
+}
+
+.destinationSearch input::placeholder {
+  color: var(--text-500);
+}
+
+/* DatePicker */
+.dateItem > div {
+  flex: 1;
+  min-width: 0;
+}
+
+/* .dateItem input {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  text-align: right;
+  cursor: pointer;
+} */
+
+/* Guests */
+.optionsDropDown {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Guest dropdown */
+.guestOptions {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 1000;
+
+  min-width: 230px;
+  padding: 1rem;
+
+  background: #fff;
+  border: 1px solid var(--text-100);
+  border-radius: 0.8rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.guestOptionItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.optionText {
+  font-size: 0.9rem;
+}
+
+.optionCounter {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.guestOptionItem .optionCounterBtn {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: var(--navy-700);
+  background: var(--primary-100);
+}
+
+/* Search button */
+.searchButtonItem {
+  width: 100%;
+}
+
+.headerSearchBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+
+  width: 100%;
+  height: 46px;
+  min-width: 0;
+  padding: 0 1.4rem;
+
+  border-radius: 0.7rem;
+  background: var(--primary-600);
+  color: #fff;
+
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+
+  transition:
+    background-color 0.2s,
+    transform 0.2s;
+}
+
+.headerSearchBtn:hover {
+  background: var(--primary-700);
+  transform: translateY(-1px);
+}
+
+/* DatePicker - override library defaults */
+.dateItem {
+  min-width: 0;
+}
+
+.dateItem .rmdp-container {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+}
+
+.dateItem .rmdp-input {
+  display: block;
+  width: 100%;
+  height: 46px;
+  margin: 0;
+  padding: 0 0.75rem;
+
+  border: 1px solid var(--text-100);
+  border-radius: 0.7rem;
+  background: rgba(255, 255, 255, 0.9);
+
+  color: var(--navy-700);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: right;
+
+  box-shadow: none;
+  outline: none;
+}
+
+.dateItem .rmdp-input:focus {
+  border-color: var(--primary-500);
+  box-shadow: 0 0 0 3px rgba(22, 169, 154, 0.1);
+}
+
+.dateItem .rmdp-input:hover {
+  border-color: var(--primary-500);
+}
+
+/* Calendar popup */
+.dateItem .rmdp-wrapper {
+  border: 1px solid var(--text-100);
+  border-radius: var(--radius-lg);
+  background: var(--cream-100);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  font-family: "Vazirmatn", sans-serif;
+}
+
+/* Calendar body */
+.dateItem .rmdp-calendar {
+  padding: 12px;
+  background: var(--cream-100);
+}
+
+/* Month and year header */
+.dateItem .rmdp-header {
+  padding: 8px 0 14px;
+  color: var(--navy-700);
+  font-family: inherit;
+  font-weight: 700;
+}
+
+/* Navigation arrows */
+.dateItem .rmdp-arrow-container {
+  border-radius: 50%;
+}
+
+.dateItem .rmdp-arrow-container:hover {
+  background-color: var(--primary-100);
+  box-shadow: none;
+}
+
+.dateItem .rmdp-arrow {
+  border-color: var(--primary-700);
+}
+
+/* Weekday names */
+.dateItem .rmdp-week-day {
+  color: var(--primary-700);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* Calendar days */
+.dateItem .rmdp-day {
+  color: var(--navy-700);
+  font-family: inherit;
+}
+
+.dateItem .rmdp-day span {
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+/* Hover */
+.dateItem .rmdp-day:not(.rmdp-disabled):not(.rmdp-day-hidden) span:hover {
+  background-color: var(--primary-100);
+  color: var(--primary-700);
+}
+
+/* Today's date */
+.dateItem .rmdp-day.rmdp-today span {
+  background-color: var(--coral-100);
+  color: var(--coral-700);
+}
+
+.dateItem .rmdp-day.rmdp-range.rmdp-selected span {
+  background-color: var(--primary-600);
+  color: var(--white);
+}
+
+/* Disabled days */
+.dateItem .rmdp-day.rmdp-disabled span {
+  color: var(--text-300);
+}
+
+/* Range background - parent day */
+.dateItem .rmdp-wrapper .rmdp-day.rmdp-range {
+  background-color: var(--primary-100) !important;
+  color: var(--primary-700) !important;
+  box-shadow: none !important;
+}
+
+/* Range background - inner circle */
+.dateItem .rmdp-wrapper .rmdp-day.rmdp-range span {
+  background-color: var(--primary-100) !important;
+  color: var(--primary-700) !important;
+  box-shadow: none !important;
+}
+
+/* Selected dates */
+.dateItem .rmdp-wrapper .rmdp-day.rmdp-selected {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.dateItem .rmdp-wrapper .rmdp-day.rmdp-selected span {
+  background-color: var(--primary-600) !important;
+  color: var(--white) !important;
+  box-shadow: none !important;
+}
+
+/* Range start and end */
+.dateItem .rmdp-wrapper .rmdp-day.rmdp-range.rmdp-selected {
+  background-color: var(--primary-100) !important;
+}
+
+.dateItem .rmdp-wrapper .rmdp-day.rmdp-range.rmdp-selected span {
+  background-color: var(--primary-600) !important;
+  color: var(--white) !important;
+}
+
+/* ---------- Small mobile (<= 420px) ---------- */
+
+@media (max-width: 420px) {
+  .headerSearch.headerSearchExpanded {
+    padding: 0.7rem;
+    gap: 0.5rem;
+  }
+}
+
+
+@media (min-width: 577px) {
+  .mobileSearchToggle {
+    padding: 0.9rem 1.1rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 769px) {
+  
+  .mobileSearchToggle {
+    display: none;
+  }
+
+  .headerSearch {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr) auto;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.55rem;
+
+    background: rgba(255, 247, 232, 0.45);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 30px rgba(36, 59, 83, 0.12);
+  }
+
+  .headerSearch.headerSearchExpanded {
+    position: static;
+    display: grid;
+    padding: 0.55rem;
+    gap: 0.5rem;
+    background: rgba(255, 247, 232, 0.45);
+    border-radius: 1.2rem;
+  }
+
+  .headerSearchItem {
+    gap: 0.45rem;
+    width: auto;
+  }
+
+  .searchControl,
+  .dateItem input,
+  .dateItem .rmdp-input {
+    height: 46px;
+    padding: 0 0.6rem;
+    font-size: 0.78rem;
+  }
+
+  .headerIcon {
+    width: 1rem;
+    height: 1rem;
+    flex-basis: 1rem;
+  }
+
+  .searchButtonItem {
+    width: auto;
+  }
+
+  .headerSearchBtn {
+    width: auto;
+    min-width: 0;
+    height: 40px;
+    padding: 0 1rem;
+    font-size: 0.82rem;
+    gap: 0.45rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  .headerSearch {
+    gap: 0.75rem;
+    padding: 0.5rem;
+  }
+
+  .headerSearchItem {
+    gap: 0.6rem;
+  }
+
+  .searchControl,
+  .dateItem input,
+  .dateItem .rmdp-input {
+    height: 46px;
+    padding: 0 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .headerIcon {
+    width: 1.2rem;
+    height: 1.2rem;
+    flex-basis: 1.2rem;
+  }
+
+  .headerSearchBtn {
+    height: 46px;
+    min-width: 125px;
+    padding: 0 1.4rem;
+    font-size: 0.9rem;
+    gap: 0.6rem;
+  }
+}
+
+/* Location list */
+.nearbyLocation {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: 100%;
+  max-height: 300px;
+  overflow-y: auto;
+  background-color: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  z-index: 100;
+}
+.destinationSearch {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.locationItem {
+  padding: 12px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--text-100);
+}
+
+.locationItem:hover {
+  background-color: var(--primary-100);
+}
+.locationItemDesc p {
+  margin: 0;
+}
+
+.locationItemDesc .name {
+  color: var(--text-700);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.locationItemDesc .location {
+  margin-top: 4px;
+  color: var(--text-500);
+  font-size: 12px;
+}

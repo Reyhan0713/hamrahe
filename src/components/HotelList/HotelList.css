@@ -1,0 +1,243 @@
+/* Hotel list */
+.hotelList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  width: 100%;
+  min-width: 0;
+}
+
+@media (min-width: 600px) {
+  .hotelList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 992px) {
+  .hotelList {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Hotel card */
+.hotelCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--text-100);
+  border-radius: var(--radius-lg);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.hotelCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.hotelCard.selected {
+  border: 2px solid var(--primary-600);
+  box-shadow: 0 0 0 3px var(--primary-100);
+}
+
+.hotelCardImage {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+.hotelCardFavorite {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+}
+
+.hotelImage {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.hotelCard:hover .hotelImage {
+  transform: scale(1.04);
+}
+
+.hotelInfo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px;
+}
+.hotelMainInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hotelInfo h3 {
+  min-width: 0;
+  margin: 0;
+  color: var(--navy-700);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.hotelLocation {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  color: var(--text-500);
+  font-size: 13px;
+}
+.hotelLocation span {
+  color: var(--primary-600);
+  font-size: 17px;
+}
+.hotelPrice {
+  margin: 0;
+  color: var(--primary-700);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.hotelPrice span {
+  color: var(--text-400);
+  font-size: 12px;
+  font-weight: 400;
+}
+.hotelPriceInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hotelTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hotelTitle h3 {
+  margin: 0;
+}
+
+.hotelRating {
+  flex-shrink: 0;
+  padding: 4px 8px;
+  color: var(--navy-700);
+  background: var(--yellow-100);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hotelDetails {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--text-500);
+  font-size: 12px;
+}
+.hotelAmenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.amenityTag,
+.amenityMore {
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+}
+.amenityTag {
+  color: var(--primary-700);
+  background: var(--primary-100);
+}
+.amenityMore {
+  color: var(--text-500);
+  background: var(--text-100);
+}
+.hotelDetailsBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 11px 14px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--primary-600);
+  color: var(--white);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+.hotelDetailsBtn:hover {
+  background: var(--primary-700);
+}
+
+.hotelReviews {
+  margin: 0;
+  color: var(--text-500);
+  font-size: 12px;
+}
+
+.hotelFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--text-100);
+}
+
+.emptyResults {
+  padding: 20px 0;
+  color: var(--text-500);
+}
+
+/* Price & Total price */
+.hotelPriceWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hotelTotalPrice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--text-100);
+  color: var(--text-500);
+  font-size: 12px;
+}
+
+.hotelTotalPrice strong {
+  color: var(--primary-700);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.hotelTotalPrice strong span {
+  font-size: 11px;
+  font-weight: 500;
+}

@@ -1,0 +1,227 @@
+.filterPanel {
+  width: 100%;
+  height: fit-content;
+  padding: 18px;
+  background: var(--white);
+  border: 1px solid var(--text-100);
+  border-radius: var(--radius-lg);
+}
+
+.filterHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filterHeader h3 {
+  margin: 0;
+  color: var(--navy-700);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.filterToggle,
+.filterReset {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filterToggle {
+  padding: 8px 12px;
+  color: var(--primary-700);
+  background: var(--primary-100);
+  border-radius: var(--radius-md);
+}
+
+.filterReset {
+  padding: 6px 0;
+  color: var(--text-500);
+  background: transparent;
+}
+
+.filterReset:hover {
+  color: var(--primary-700);
+}
+
+.filterContent {
+  display: none;
+  margin-top: 20px;
+}
+
+.filterContent.isOpen {
+  display: block;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 0;
+  border-top: 1px solid var(--text-100);
+}
+
+.filterGroup h4 {
+  margin: 0;
+  color: var(--navy-700);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.priceRangeLabels {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--text-500);
+  font-size: 12px;
+}
+
+.filterGroup > label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text-500);
+  font-size: 13px;
+}
+
+.priceSlider {
+  position: relative;
+  height: 24px;
+  margin: 8px 0;
+  direction: ltr;
+}
+
+.priceSlider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 5px;
+  transform: translateY(-50%);
+  border-radius: 10px;
+  background: var(--text-100);
+}
+
+.priceSlider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: var(--min-percent);
+  right: calc(100% - var(--max-percent));
+  height: 5px;
+  transform: translateY(-50%);
+  border-radius: 10px;
+  background: var(--primary-600);
+}
+
+.priceSlider input[type="range"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  background: none;
+  pointer-events: none;
+  direction: ltr;
+  cursor: pointer;
+}
+
+.priceSlider input[type="range"]::-webkit-slider-runnable-track {
+  height: 5px;
+  background: transparent;
+}
+
+.priceSlider input[type="range"]::-moz-range-track {
+  height: 5px;
+  background: transparent;
+}
+
+.priceSlider input[type="range"]::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  margin-top: -6.5px;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 3px solid var(--white);
+  border-radius: 50%;
+  background: var(--primary-600);
+  box-shadow: 0 0 0 1px var(--primary-600);
+  pointer-events: auto;
+  cursor: grab;
+}
+
+.priceSlider input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 3px solid var(--white);
+  border-radius: 50%;
+  background: var(--primary-600);
+  box-shadow: 0 0 0 1px var(--primary-600);
+  pointer-events: auto;
+  cursor: grab;
+}
+
+.filterGroup select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--text-100);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--navy-700);
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.filterGroup select:focus {
+  border-color: var(--primary-600);
+}
+
+.amenitiesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.amenitiesList label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-500);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.amenitiesList input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--primary-600);
+  cursor: pointer;
+}
+
+/* Tablet and desktop */
+@media (min-width: 768px) {
+  .filterPanel {
+    position: sticky;
+    top: 24px;
+  }
+
+  .filterToggle {
+    display: none;
+  }
+
+  .filterContent {
+    display: block;
+  }
+}

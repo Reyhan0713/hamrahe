@@ -1,0 +1,204 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+.siteHeader {
+  z-index: 40;
+  width: 100%;
+}
+
+.siteHeaderHome {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+}
+
+.siteHeaderInner {
+  position: relative;
+  background: #fffdf9;
+  border-bottom: 1px solid #eee9e0;
+}
+
+.siteHeaderContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  box-sizing: border-box;
+  width: min(1400px, 100%);
+  min-height: 64px;
+  margin: 0 auto;
+  padding: 10px 16px;
+}
+
+.siteLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  text-decoration: none;
+}
+
+.siteLogo img {
+  display: block;
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+}
+
+.siteLogo span {
+  color: #ff8b62;
+}
+
+.siteNavigation {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 24px;
+}
+
+.favoritesLink {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  color: #253746;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.favoritesIcon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff8ec;
+  color: #16a99a;
+  transition: all 0.2s ease;
+}
+
+.favoritesIcon svg {
+  font-size: 1.15rem;
+}
+
+.favoritesLink:hover .favoritesIcon {
+  background: #e4f6f2;
+  color: #108b80;
+  transform: translateY(-2px);
+}
+
+.favoritesBadge {
+  position: absolute;
+  top: -3px;
+  right: -4px;
+  display: grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 4px;
+  border: 2px solid white;
+  border-radius: 20px;
+  background: #ff8b62;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.favoritesText {
+  display: none;
+}
+
+.siteHeaderHome .favoritesLink {
+  color: #fff;
+}
+
+.siteHeaderHome .favoritesLink:hover {
+  color: #ffc857;
+}
+
+.siteHeaderHome .favoritesIcon {
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.siteHeaderHome .favoritesLink:hover .favoritesIcon {
+  background: rgba(255, 255, 255, 0.3);
+  color: #ffc857;
+}
+
+.siteHeaderHome .siteLogo {
+  color: #fff;
+}
+
+/* Header layout */
+.homeSearchSlot {
+  position: static;
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  transform: none;
+  z-index: 30;
+}
+
+.siteHeaderHome .siteHeaderContainer {
+  gap: 8px;
+  padding: 10px 12px;
+}
+
+.siteHeaderHome .siteLogo img {
+  width: 44px;
+  height: 44px;
+}
+
+.siteHeaderHome .homeSearchSlot {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.siteHeaderHome .siteNavigation {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.siteHeaderHome .favoritesIcon {
+  width: 38px;
+  height: 38px;
+}
+
+/* ---------- 601px+ (tablet & desktop) ---------- */
+@media (min-width: 601px) {
+  .siteHeaderContainer {
+    gap: 16px;
+    min-height: 76px;
+    padding: 12px 24px;
+  }
+
+  .siteLogo {
+    font-size: 1rem;
+  }
+
+  .siteLogo img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .favoritesLink {
+    gap: 9px;
+  }
+
+  .favoritesIcon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .favoritesText {
+    display: inline;
+  }
+}

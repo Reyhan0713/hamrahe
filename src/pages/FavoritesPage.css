@@ -1,0 +1,95 @@
+.favoritesPage {
+  min-height: 60vh;
+  padding: 48px 20px 70px;
+  background: #fffdf9;
+}
+
+.favoritesContainer {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.favoritesHeader {
+  margin-bottom: 28px;
+}
+
+.favoritesHeader h1 {
+  margin-bottom: 10px;
+  color: #253746;
+  font-size: 1.6rem;
+}
+
+.favoritesHeader p {
+  color: #87939c;
+  font-size: 0.95rem;
+}
+
+.favoritesCount {
+  margin-bottom: 20px;
+  color: #64727c;
+  font-size: 0.9rem;
+}
+
+.emptyFavorites {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  padding: 32px 20px;
+  border: 1px dashed #d9e8e4;
+  border-radius: 20px;
+  background: #f7fbf9;
+  text-align: center;
+}
+
+.emptyFavoritesIcon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: #fff1eb;
+  color: #f06f50;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.emptyFavorites h2 {
+  margin-bottom: 12px;
+  color: #253746;
+  font-size: 1.2rem;
+}
+
+.emptyFavorites p {
+  max-width: 380px;
+  margin-bottom: 24px;
+  color: #87939c;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.exploreHotelsBtn {
+  padding: 11px 26px;
+  border-radius: 10px;
+  background: #16a99a;
+  color: white;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.exploreHotelsBtn:hover {
+  background: #128f83;
+}
+
+@media (max-width: 600px) {
+  .favoritesPage {
+    padding: 32px 14px 50px;
+  }
+
+  .favoritesHeader h1 {
+    font-size: 1.3rem;
+  }
+}
