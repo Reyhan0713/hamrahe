@@ -31,6 +31,7 @@
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
+  position: relative;
 }
 
 .hotelCard:hover {
@@ -172,6 +173,8 @@
   background: var(--text-100);
 }
 .hotelDetailsBtn {
+  position: static;
+  isolation: isolate;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -189,6 +192,13 @@
     background 0.2s ease,
     transform 0.2s ease;
 }
+.hotelDetailsBtn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+
 .hotelDetailsBtn:hover {
   background: var(--primary-700);
 }

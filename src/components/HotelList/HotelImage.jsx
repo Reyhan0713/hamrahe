@@ -1,11 +1,9 @@
 import { useState } from "react";
 
 function HotelImage({ hotel }) {
-  const placeholder = "/images/hotel-placeholder.jpg";
+  const placeholder = "/images/hotel-placeholder.webp";
 
-  const [imageSrc, setImageSrc] = useState(
-    `/images/hotels/${hotel.id}.webp`,
-  );
+  const [imageSrc, setImageSrc] = useState(`/images/hotels/${hotel.id}.webp`);
 
   const handleImageError = () => {
     setImageSrc(placeholder);
